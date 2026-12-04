@@ -1,5 +1,9 @@
 # Sum up 3 December's world news in one image
 
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/officialtirmawati/news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/officialtirmawati/news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+
 Bounty: https://make.fun/bounty/news-image-20261203
 Slug: `news-image-20261203`
 Prize: $100 total, 50 places paid (1st $20) · Deadline: 5 Dec 2026, 07:00 WIB
